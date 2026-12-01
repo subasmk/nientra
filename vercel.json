@@ -1,0 +1,17 @@
+{
+  "cleanUrls": true,
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "has": [{ "type": "host", "value": "nientra.vercel.app" }],
+      "destination": "https://nientra.xyz/$1",
+      "permanent": true
+    },
+    {
+      "source": "/(.*)",
+      "has": [{ "type": "host", "value": "nientra-2.vercel.app" }],
+      "destination": "https://nientra.xyz/$1",
+      "permanent": true
+    }
+  ]
+}
