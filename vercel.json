@@ -6,7 +6,7 @@
       "headers": [
         {
           "key": "Content-Security-Policy",
-          "value": "default-src 'self'; script-src 'self' 'sha256-xJo25xfYkwiM/ci6Gfdwjh79yKKz+psC+PWc818B2M0=' 'sha256-dIftthHtezwlL9e16IJmSk1RINulGD0J7jBYYCTLCp4='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests"
+          "value": "default-src 'self'; script-src 'self' 'sha256-+G2MV3z4Fch6Pg3iJpWfNDd37MC0776Xd+K047rideQ=' 'sha256-+iBygah9VQEBmxoidlKhkeKTgjl79l3UHRJfZslU2WA=' 'sha256-/IItUfqr3lNjIH/LeCjc58cFLxndKqpjVttaws2rk9U=' 'sha256-DYBAaonztBvu2Qlbyd0U95S8MT26OHjmwjrZC4+M04Q=' 'sha256-Nf7rY3FlhvJJNQ5Zt1KefDUffS6xjX+1A/Jkif6gHvc=' 'sha256-PaC7zuG5LVrzxW35Ipa+1N9Lj2n8dhX+kz/lDljqSvg=' 'sha256-RKS8/aEazpDUFwFsYB85dihzabT2HJShDMV+omS2lOM=' 'sha256-d7gYW7s6BoHUW3AIU8lhyNISd2emGwxpTexIFRkFEwU=' 'sha256-dIftthHtezwlL9e16IJmSk1RINulGD0J7jBYYCTLCp4=' 'sha256-qje2FQqFarphO+gSyJxrYz3VIJjmmPFlobzD/PN32UY=' 'sha256-t5gi4gZHsVz2gM787yX56r8oKQyCr7m7aRYL9bHrk58=' 'sha256-xJo25xfYkwiM/ci6Gfdwjh79yKKz+psC+PWc818B2M0='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests"
         },
         {
           "key": "Strict-Transport-Security",
@@ -38,13 +38,23 @@
   "redirects": [
     {
       "source": "/(.*)",
-      "has": [{ "type": "host", "value": "nientra.vercel.app" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "nientra.vercel.app"
+        }
+      ],
       "destination": "https://nientra.xyz/$1",
       "permanent": true
     },
     {
       "source": "/(.*)",
-      "has": [{ "type": "host", "value": "nientra-2.vercel.app" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "nientra-2.vercel.app"
+        }
+      ],
       "destination": "https://nientra.xyz/$1",
       "permanent": true
     }
